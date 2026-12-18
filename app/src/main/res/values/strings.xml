@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FireRobot</string>
+    <string name="accessibility_description">سرویس کنترل لمس FireRobot؛ فقط با فعال‌سازی دستی کاربر.</string>
+</resources>
